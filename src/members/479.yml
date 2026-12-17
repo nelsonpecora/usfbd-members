@@ -53,6 +53,14 @@ seminars:
     date: "2024-11-09"
     location: Zentokan
     instructor: Zach Biesanz / Rob Raimondi
+  - name: Chuden Kata
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Douglas Firestone
+  - name: Test Cutting
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Noah Mitchell / Russell Gordon
 taikai:
   - name: Tri State Tai Kai
     date: "2019-10-20"

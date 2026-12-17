@@ -7,6 +7,8 @@ manualCurrentRank: Yondan
 ranks:
   - name: Godan
     date: "2017-11-19"
+  - name: Rokudan
+    date: "2026-12-15"
 isActive: false
 seminars: []
 taikai: []

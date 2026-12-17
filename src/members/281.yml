@@ -9,6 +9,8 @@ ranks:
     date: "2017-11-19"
   - name: Sandan
     date: "2023-02-19"
+  - name: Yondan
+    date: "2026-07-11"
 isActive: false
 seminars:
   - name: Chuden Kata

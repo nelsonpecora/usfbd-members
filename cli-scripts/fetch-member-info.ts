@@ -15,12 +15,20 @@ import {
   loadSeminarSpreadsheet,
   loadSeminarSubmissionSpreadsheet,
   loadTaikaiSubmissionSpreadsheet,
+  validateEnv,
 } from "./google-sheets";
 import { mergeInfo } from "./ranks";
 
 const ROOT = path.join(fileURLToPath(new URL(".", import.meta.url)), "..");
 
 export async function main(): Promise<void> {
+  try {
+    validateEnv();
+  } catch (e) {
+    console.error((e as Error).message);
+    process.exit(1);
+  }
+
   console.log("Fetching member data...");
   const memberSpreadsheet = await loadMemberSpreadsheet();
   const seminarSpreadsheet = await loadSeminarSpreadsheet();

@@ -5,6 +5,7 @@ import {
   getSeminarInfo,
   getAdditionalSeminarInfo,
   getAdditionalTaikaiInfo,
+  validateEnv,
 } from "./google-sheets";
 
 function makeRow(data: Record<string, string | undefined>): GoogleSpreadsheetRow {
@@ -512,5 +513,25 @@ describe("getAdditionalTaikaiInfo", () => {
     const info = await getAdditionalTaikaiInfo(doc as any);
 
     expect(info["999"][0].wins).toHaveLength(0);
+  });
+});
+
+describe("validateEnv", () => {
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
+
+  it("does not throw when all variables are set", () => {
+    vi.stubEnv("GOOGLE_SERVICE_ACCOUNT_EMAIL", "a@example.com");
+    vi.stubEnv("GOOGLE_PRIVATE_KEY", "key");
+
+    expect(() => validateEnv()).not.toThrow();
+  });
+
+  it("throws naming every missing variable", () => {
+    vi.stubEnv("GOOGLE_SERVICE_ACCOUNT_EMAIL", "");
+    vi.stubEnv("GOOGLE_PRIVATE_KEY", "");
+
+    expect(() => validateEnv()).toThrow(/GOOGLE_SERVICE_ACCOUNT_EMAIL, GOOGLE_PRIVATE_KEY/);
   });
 });

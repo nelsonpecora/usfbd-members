@@ -44,4 +44,12 @@ seminars:
     date: "2026-02-01"
     location: Zentokan
     instructor: Noah Mitchell / Russell Gordon
+  - name: Chuden Kata
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Douglas Firestone
+  - name: Tameshigiri
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Noah Mitchell / Matt Odell
 taikai: []

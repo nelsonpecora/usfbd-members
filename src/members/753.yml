@@ -3,5 +3,17 @@ firstName: Joe
 lastName: Parlanti
 joined: "2026-01-15"
 dojo: Mikazuki
-ranks: []
+ranks:
+  - name: Shodan
+    date: "2026-04-19"
 isActive: false
+seminars:
+  - name: Shoden Kata
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Russell Gordon
+  - name: Test Cutting
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Noah Mitchell / Russell Gordon
+taikai: []

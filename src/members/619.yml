@@ -3,5 +3,7 @@ firstName: Kyle
 lastName: Johnson
 joined: "2020-03-09"
 dojo: Seiryukan
-ranks: []
+ranks:
+  - name: Shodan
+    date: "2026-07-11"
 isActive: true

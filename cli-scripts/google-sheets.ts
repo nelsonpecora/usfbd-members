@@ -20,7 +20,21 @@ export type MissingId = {
   dojo?: string | null;
 };
 
+const REQUIRED_ENV_VARS = ["GOOGLE_SERVICE_ACCOUNT_EMAIL", "GOOGLE_PRIVATE_KEY"] as const;
+
+export function validateEnv(): void {
+  const missing = REQUIRED_ENV_VARS.filter((name) => !process.env[name]);
+
+  if (missing.length > 0) {
+    throw new Error(
+      `Missing required environment variable(s): ${missing.join(", ")}. Add them to a .env file in the repo root.`,
+    );
+  }
+}
+
 export function makeAuth() {
+  validateEnv();
+
   return new JWT({
     email: process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL,
     key: process.env.GOOGLE_PRIVATE_KEY!.replace(/\\n/g, "\n"),

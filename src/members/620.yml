@@ -62,7 +62,19 @@ seminars:
   - name: USFBD Tameshigiri
     date: "2025-03-30"
     location: Mountain Stream Budo
+  - name: Chuden Kata
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Douglas Firestone
+  - name: Test Cutting
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Noah Mitchell / Russell Gordon
 taikai:
+  - name: Goyokai Kendo Shiai
+    date: "2018-10-07"
+    location: Boston, MA
+    wins: []
   - name: Tri State Tai Kai
     date: "2019-10-20"
     location: Fort Lee, NJ

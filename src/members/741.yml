@@ -3,5 +3,17 @@ firstName: Max
 lastName: Choi
 joined: "2025-12-14"
 dojo: Genbukan
-ranks: []
+ranks:
+  - name: Shodan
+    date: "2026-04-19"
 isActive: false
+seminars:
+  - name: Shoden Kata
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Russell Gordon
+  - name: Test Cutting
+    date: "2026-04-19"
+    location: Mountain Stream Budo
+    instructor: Noah Mitchell / Russell Gordon
+taikai: []
